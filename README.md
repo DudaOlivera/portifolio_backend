@@ -28,9 +28,9 @@ Estes são alguns dos projetos que desenvolvi e que você pode encontrar no meu 
 
 | Projeto | Descrição | Techs |
 | :--- | :--- | :--- |
-| **Automação de Relatórios** | Script que automatiza coleta de dados e gera PDFs, otimizando o tempo em 80%. | Python |
-| **Reconhecimento Facial** | Sistema de autenticação em tempo real utilizando OpenCV e ML. | Python, OpenCV |
-| **Análise de Sentimento** | Classificação de textos hospedada na AWS. | Pandas, Scikit-learn, AWS |
+| **Plate Detector** | Projeto de Detecção de placas e leitura de Caracteres utilizando.| Python, OpenCV, EasyCR|
+| **PyDiariZ** | Projeto de Transcrição e Diarização. | Python, AssemblyAI, Openai |
+| **AuraDoc** | Sistema de Organização Inteligente de Documentos (OCR + IA) | Python, OCR, IA |
 
 ---
 
