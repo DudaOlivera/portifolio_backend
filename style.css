@@ -216,7 +216,7 @@ section{ padding:12rem 8% 6rem; }
 
 .project-preview{
     position:fixed; top:0; left:0; z-index:50; pointer-events:none;
-    width:8rem; height:8rem; border-radius:50%;
+    width:3.6rem; height:3.6rem; border-radius:50%;
     display:grid; place-items:center;
     background:var(--main-color); color:#fff;
     box-shadow:0 0 2.4rem rgba(var(--main-rgb),.6);
@@ -224,7 +224,7 @@ section{ padding:12rem 8% 6rem; }
     transition:opacity .3s, scale .4s cubic-bezier(.22,.8,.25,1), rotate .5s cubic-bezier(.22,.8,.25,1);
 }
 .project-preview.show{ opacity:1; scale:1; rotate:0deg; }
-.project-preview i{ font-size:3.6rem; }
+.project-preview i{ font-size:1.8rem; }
 
 /* telas de toque: sem imagem flutuante, imagem aparece dentro da linha */
 @media (hover:none), (max-width:768px){
