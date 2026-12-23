@@ -29,7 +29,7 @@ Estes são alguns dos projetos que desenvolvi e que você pode encontrar no meu 
 | Projeto | Descrição | Techs |
 | :--- | :--- | :--- |
 | **Plate Detector** | Projeto de Detecção de placas e leitura de Caracteres utilizando.| Python, OpenCV, EasyCR|
-| **PyDiariZ** | Projeto de Transcrição e Diarização. | Python, AssemblyAI, Openai |
+| **PyDiariZ** | Projeto de Transcrição e Diarização. | Python, AssemblyAI, Ollama |
 | **AuraDoc** | Sistema de Organização Inteligente de Documentos (OCR + IA) | Python, OCR, IA |
 
 ---
