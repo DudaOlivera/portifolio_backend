@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Duda Oliveira | Portfólio Desenvolvimento Back end</title>
+    <title>Duda Oliveira | Python Developer & Generative AI</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="icon" href="assets/favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-    <script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';</script>
+    <script>document.documentElement.dataset.theme = localStorage.getItem('theme-v4') || 'lavender';</script>
     <script src="scripts.js" defer></script>
 </head>
 <body>
@@ -17,6 +17,7 @@
         <a href="#home" class="logo">Maria Eduarda</a>
         <nav class="navbar">
             <a href="#home" class="active">Home</a>
+            <a href="#experience">Experiência</a>
             <a href="#tech-stack">Stack</a>
             <a href="#portfolio">Projetos</a>
             <a href="#contact">Contato</a>
@@ -34,10 +35,9 @@
         <div class="home-content fade">
             <h3>Olá, sou</h3>
             <h1><span id="typed">Duda</span><span class="cursor"></span></h1>
-            <p>Formada em Análise e Desenvolvimento de Sistemas, atuo com IA Generativa e automação de processos.
-            Desenvolvo soluções em Python utilizando LLMs, agentes de IA e integrações com APIs para criar sistemas inteligentes,
-            automatizar tarefas e otimizar processos.<br><br>
-            Também possuo experiência em Visão Computacional e conhecimentos em Data Science.</p>
+            <h2 class="role">Python Developer &amp; Generative AI</h2>
+            <p>Desenvolvedora back-end formada em Análise e Desenvolvimento de Sistemas. Construo aplicações em Python e soluções de IA Generativa,
+            com APIs REST, integração entre sistemas, agentes inteligentes e aplicações com LLMs e RAG.</p>
             <div class="home-actions">
                 <a href="assets/Maria_Eduarda_Oliveira_Curriculo.pdf" class="btn">Download CV</a>
                 <a href="https://github.com/DudaOlivera" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
@@ -49,46 +49,90 @@
         </div>
     </section>
 
-    <section class="tech-stack" id="tech-stack">
-        <h2 class="heading fade">Stack Tecnológica</h2>
-        <div class="tech-stack-container">
-            <div class="stack-card fade">
-                <h3><i class="fa-solid fa-code"></i> Linguagens &amp; Banco de Dados</h3>
-                <div class="tiles">
-                    <div class="tile"><i class="fa-brands fa-python"></i><span>Python</span></div>
-                    <div class="tile"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
-                    <div class="tile"><i class="fa-solid fa-database"></i><span>PostgreSQL</span></div>
+    <section class="experience" id="experience">
+        <h2 class="heading fade">Experiência &amp; Formação</h2>
+        <div class="exp-grid">
+            <div class="exp-col fade">
+                <h3><i class="fa-solid fa-briefcase"></i> Experiência</h3>
+                <div class="exp-list">
+                <div class="exp-item">
+                    <h4>Desenvolvedora Python &amp; IA</h4>
+                    <span>Gestora de Dados, Garça/SP · Jan 2026 - Atual</span>
+                    <p>APIs REST com FastAPI, bancos de dados e serviços de IA. Principal projeto: sistema de avaliação de reuniões comerciais com LLMs e RAG.</p>
+                </div>
+                <div class="exp-item">
+                    <h4>Estagiária de Desenvolvimento</h4>
+                    <span>Gestora de Dados, Garça/SP · Jan 2025 - Dez 2025</span>
+                    <p>Anotação de dados para modelos de IA e reconhecimento de placas veiculares com OpenCV e EasyOCR.</p>
+                </div>
                 </div>
             </div>
-            <div class="stack-card fade">
-                <h3><i class="fa-solid fa-brain"></i> IA &amp; Machine Learning</h3>
-                <div class="tiles">
-                    <div class="tile"><i class="fa-solid fa-brain"></i><span>Machine Learning</span></div>
-                    <div class="tile"><i class="fa-solid fa-eye"></i><span>Visão Computacional</span></div>
-                    <div class="tile"><i class="fa-solid fa-camera-retro"></i><span>OpenCV</span></div>
-                    <div class="tile"><i class="fa-solid fa-font"></i><span>EasyOCR</span></div>
+            <div class="exp-col fade">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Formação</h3>
+                <div class="exp-list">
+                <div class="exp-item">
+                    <h4>Análise e Desenvolvimento de Sistemas</h4>
+                    <span>Fatec Garça · Conclusão 2025</span>
                 </div>
-            </div>
-            <div class="stack-card fade">
-                <h3><i class="fa-solid fa-link"></i> Frameworks &amp; APIs de IA</h3>
-                <div class="tiles">
-                    <div class="tile"><i class="fa-solid fa-link"></i><span>LangChain</span></div>
-                    <div class="tile"><i class="fa-solid fa-robot"></i><span>Agno</span></div>
-                    <div class="tile"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Ollama</span></div>
-                    <div class="tile"><i class="fa-solid fa-microphone"></i><span>AssemblyAI</span></div>
+                <div class="exp-item">
+                    <h4>Técnico em Informática</h4>
+                    <span>Etec Monsenhor Antônio Magliano · Conclusão 2022</span>
                 </div>
-            </div>
-            <div class="stack-card fade">
-                <h3><i class="fa-solid fa-cloud"></i> Cloud &amp; Versionamento</h3>
-                <div class="tiles">
-                    <div class="tile"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
-                    <div class="tile"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-                    <div class="tile"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+                <div class="exp-item">
+                    <h4>AWS</h4>
+                    <span>Amazon Bedrock Getting Started e Developing Machine Learning Solutions</span>
+                </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <section class="tech-stack" id="tech-stack">
+        <h2 class="heading fade">Stack Tecnológica</h2>
+        <div class="tech-stack-container">
+            <div class="stack-card fade">
+                <h3><i class="fa-solid fa-code"></i> Linguagens &amp; Back-end</h3>
+                <div class="tiles">
+                    <div class="tile"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                    <div class="tile"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+                    <div class="tile"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                    <div class="tile"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+                    <div class="tile"><i class="fa-solid fa-plug"></i><span>APIs REST</span></div>
+                    <div class="tile"><i class="fa-solid fa-shield-halved"></i><span>Pydantic</span></div>
+                </div>
+            </div>
+            <div class="stack-card fade">
+                <h3><i class="fa-solid fa-brain"></i> IA Generativa</h3>
+                <div class="tiles">
+                    <div class="tile"><i class="fa-solid fa-brain"></i><span>LLMs</span></div>
+                    <div class="tile"><i class="fa-solid fa-book-open"></i><span>RAG</span></div>
+                    <div class="tile"><i class="fa-solid fa-robot"></i><span>Agentes de IA</span></div>
+                    <div class="tile"><i class="fa-solid fa-terminal"></i><span>Engenharia de Prompts</span></div>
+                    <div class="tile"><i class="fa-brands fa-aws"></i><span>Amazon Bedrock</span></div>
+                    <div class="tile"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Ollama</span></div>
+                </div>
+            </div>
+            <div class="stack-card fade">
+                <h3><i class="fa-solid fa-eye"></i> Visão Computacional &amp; Bancos</h3>
+                <div class="tiles">
+                    <div class="tile"><i class="fa-solid fa-camera-retro"></i><span>OpenCV</span></div>
+                    <div class="tile"><i class="fa-solid fa-font"></i><span>EasyOCR</span></div>
+                    <div class="tile"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+                    <div class="tile"><i class="fa-solid fa-database"></i><span>PostgreSQL</span></div>
+                </div>
+            </div>
+            <div class="stack-card fade">
+                <h3><i class="fa-solid fa-cloud"></i> Infra &amp; Ferramentas</h3>
+                <div class="tiles">
+                    <div class="tile"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+                    <div class="tile"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+                    <div class="tile"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+                    <div class="tile"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+                    <div class="tile"><i class="fa-brands fa-gitlab"></i><span>GitLab</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
     <section class="portfolio" id="portfolio">
         <h2 class="heading fade">Projetos</h2>
         <div class="project-list">

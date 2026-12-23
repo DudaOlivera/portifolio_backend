@@ -82,8 +82,8 @@ if (preview && matchMedia('(hover: hover)').matches) {
 
 // Seletor de temas (as cores de cada tema ficam no style.css)
 const THEMES = [
-    ['dark', 'Escuro'], ['midnight', 'Meia-noite'], ['ocean', 'Oceano'], ['forest', 'Floresta'], ['hacker', 'Hacker'],
-    ['sunset', 'Pôr do Sol'], ['coffee', 'Café'], ['light', 'Claro'], ['lavender', 'Lavanda'], ['rose', 'Rosa'],
+    ['dark', 'Escuro'], ['midnight', 'Meia-noite'], ['ocean', 'Oceano'], 
+    ['sunset', 'Pôr do Sol'], ['coffee', 'Café'], ['lavender-dark', 'Lavanda Escuro'], ['light', 'Claro'], ['lavender', 'Lavanda'], ['rose', 'Rosa'],
 ];
 const themeBtn = document.querySelector('#theme-btn');
 const themePanel = document.querySelector('#theme-panel');
@@ -102,7 +102,7 @@ THEMES.forEach(([id, name], i) => {
 
 function applyTheme(id) {
     document.documentElement.dataset.theme = id;
-    localStorage.setItem('theme', id);
+    localStorage.setItem('theme-v4', id);
     themeList.querySelectorAll('.theme-card').forEach(c => c.classList.toggle('active', c.dataset.theme === id));
 }
 function setPanel(open) {
@@ -114,5 +114,5 @@ themePanel.addEventListener('click', (e) => e.stopPropagation());
 document.addEventListener('click', () => setPanel(false));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setPanel(false); });
 
-const saved = localStorage.getItem('theme');
+const saved = localStorage.getItem('theme-v4');
 applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'lavender');

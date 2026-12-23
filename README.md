@@ -1,6 +1,6 @@
 # 🚀 Portfólio: Duda Oliveira | Back-end Developer
 
-Bem-vindo ao repositório do meu portfólio pessoal. Aqui apresento meus projetos focados em **Back-end**, com ênfase em **Python, Automação, Visão Computacional e Data Science**.
+Bem-vindo ao repositório do meu portfólio pessoal. Aqui apresento meus projetos focados em **Back-end**, com ênfase em **Python, IA Generativa e Visão Computacional**.
 
 ---
 
