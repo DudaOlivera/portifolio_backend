@@ -115,4 +115,4 @@ document.addEventListener('click', () => setPanel(false));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setPanel(false); });
 
 const saved = localStorage.getItem('theme');
-applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'dark');
+applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'lavender');
