@@ -225,7 +225,6 @@ section{ padding:12rem 8% 6rem; }
 }
 .project-preview.show{ opacity:1; scale:1; rotate:0deg; }
 .project-preview i{ font-size:1.8rem; }
-.num-icon{ width:4.4rem; height:4.4rem; border-radius:.5rem; object-fit:cover; display:block; }
 
 /* telas de toque: sem imagem flutuante, imagem aparece dentro da linha */
 @media (hover:none), (max-width:768px){
