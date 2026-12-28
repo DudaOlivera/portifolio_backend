@@ -187,13 +187,17 @@
                 <h3>Vamos nos conectar!</h3>
                 <a href="https://www.linkedin.com/in/maria-eduarda-oliveira-a2696720a/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i> LinkedIn</a>
                 <a href="https://github.com/DudaOlivera" target="_blank" rel="noopener"><i class='bx bxl-github'></i> GitHub</a>
-                <a href="mailto:SEU_EMAIL@exemplo.com"><i class='bx bx-envelope'></i> Email</a>
+                <a href="mailto:mariaoliveira94689@gmail.com"><i class='bx bx-envelope'></i> Email</a>
             </div>
-            <form action="#" class="fade">
+            <form action="https://api.web3forms.com/submit" method="POST" class="fade" id="contact-form">
+                <input type="hidden" name="access_key" value="5291a653-78ff-44ad-8ae3-4021bf997150">
+                <input type="hidden" name="subject" value="Nova mensagem do portfólio">
+                <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
                 <div class="field"><i class='bx bx-user'></i><input type="text" name="nome" placeholder="Seu nome" required></div>
                 <div class="field"><i class='bx bx-envelope'></i><input type="email" name="email" placeholder="Seu email" required></div>
                 <div class="field"><i class='bx bx-message-square-detail'></i><textarea name="message" id="message" rows="5" placeholder="Sua mensagem" required></textarea></div>
                 <button type="submit" class="btn"><i class='bx bx-send'></i> ENVIAR MENSAGEM</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
         </div>
     </section>

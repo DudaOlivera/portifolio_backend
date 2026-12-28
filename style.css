@@ -329,3 +329,5 @@ section{ padding:12rem 8% 6rem; }
     *{ animation:none !important; transition:none !important; }
     .js .fade{ opacity:1; transform:none; }
 }
+
+.form-status{ min-height:2rem; margin-top:1.2rem; font-size:1.4rem; color:var(--muted-color); text-align:center; }

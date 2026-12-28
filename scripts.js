@@ -116,3 +116,30 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setPanel(f
 
 const saved = localStorage.getItem('theme-v4');
 applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'lavender');
+
+// Formulário de contato (envio por e-mail via Web3Forms)
+const form = document.querySelector('#contact-form');
+if (form) {
+    const status = document.querySelector('#form-status');
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        status.textContent = 'Enviando...';
+        try {
+            const res = await fetch(form.action, {
+                method: 'POST',
+                headers: { Accept: 'application/json' },
+                body: new FormData(form),
+            });
+            const data = await res.json();
+            if (!res.ok || !data.success) throw new Error();
+            form.reset();
+            status.textContent = 'Mensagem enviada! Obrigada pelo contato.';
+        } catch {
+            status.textContent = 'Não foi possível enviar. Tente novamente ou use o e-mail ao lado.';
+        } finally {
+            btn.disabled = false;
+        }
+    });
+}
