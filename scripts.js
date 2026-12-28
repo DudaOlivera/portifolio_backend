@@ -102,7 +102,7 @@ THEMES.forEach(([id, name], i) => {
 
 function applyTheme(id) {
     document.documentElement.dataset.theme = id;
-    localStorage.setItem('theme-v4', id);
+    localStorage.setItem('theme-v5', id);
     themeList.querySelectorAll('.theme-card').forEach(c => c.classList.toggle('active', c.dataset.theme === id));
 }
 function setPanel(open) {
@@ -114,8 +114,8 @@ themePanel.addEventListener('click', (e) => e.stopPropagation());
 document.addEventListener('click', () => setPanel(false));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setPanel(false); });
 
-const saved = localStorage.getItem('theme-v4');
-applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'lavender');
+const saved = localStorage.getItem('theme-v5');
+applyTheme(THEMES.some(([id]) => id === saved) ? saved : 'lavender-dark');
 
 // Formulário de contato (envio por e-mail via Web3Forms)
 const form = document.querySelector('#contact-form');
