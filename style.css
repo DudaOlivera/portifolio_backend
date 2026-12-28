@@ -220,7 +220,7 @@ section{ padding:12rem 8% 6rem; }
 .row-num{ font-size:1.4rem; font-weight:500; color:var(--main-color); }
 .row-main h3{ font-size:2.2rem; font-weight:600; margin-bottom:.3rem; }
 .row-main p{ font-size:1.4rem; color:var(--muted-color); }
-.chips{ display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.8rem; }
+.chips{ display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.8rem; max-width:34rem; }
 .chips span{ font-size:1.2rem; color:var(--main-color); border:.1rem solid var(--border-color); padding:.4rem 1.2rem; border-radius:5rem; }
 .row-arrow{ font-size:3rem; color:var(--main-color); justify-self:end; transform:rotate(-45deg); }
 
@@ -253,7 +253,7 @@ section{ padding:12rem 8% 6rem; }
     .row-arrow{ grid-column:2; grid-row:2; }
     .row-main{ grid-column:1 / -1; }
     .row-main h3{ font-size:2rem; }
-    .chips{ grid-column:1 / -1; justify-content:flex-start; }
+    .chips{ grid-column:1 / -1; justify-content:flex-start; max-width:none; }
 }
 
 /* Contato */
